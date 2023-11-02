@@ -7,13 +7,13 @@ improves performance.
 ![alt text](./ParamTimesTwoModel.png "ParamTimesTwoModel")
 
 The first method uses PostSteFcn callback to get the latest simulation results (response) and update
-parameter values (stimuli). to sue this method, the model should be setup as shown above, with
+parameter values (stimuli). to use this method, the model should be setup as shown above, with
 stimuli coming into the model as parameter updates.
 
 ![alt text](./InputTimesTwoModel.png "InputTimesTwoModel")
 
 The second method uses ExternalInputsFcn to get the latest simulation results (response) and specify
-new input signal values (stimuli). For this method, the model should be setup as shown above, with
+new input signal values (stimuli). For this method the model should be setup as shown above, with
 the stimuli coming in the model as an input signal.
 
 The first method is easier to implement and understand but limits the stimuli to be constant between
