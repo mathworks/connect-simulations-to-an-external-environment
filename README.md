@@ -14,14 +14,13 @@ stimuli coming into the model as parameter updates.
 
 The second method uses ExternalInputsFcn to get the latest simulation results (response) and specify
 new input signal values (stimuli). For this method the model should be setup as shown above, with
-the stimuli coming in the model as an input signal.
+the stimuli coming into the model as an input signal.
 
-The first method is easier to implement and understand but limits the stimuli to be constant between
-communication step. The second method is more powerful because the input signal between
-communication steps can be time series.
+The first method is easier to implement (and understand) but limits the stimuli to be constant between
+communication steps. The second method is more powerful because the input signal between
+communication steps can be a time series.
 
 The plot below shows that as communication interval is increased, simulation pace increases (i.e.,
 performace improves) due to the reduced callback overhead.
-
 
 ![alt text](./SimPaceVsCommInterval.svg "SimPaceVsCommInterval")
