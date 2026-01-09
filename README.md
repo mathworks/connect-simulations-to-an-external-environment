@@ -13,7 +13,8 @@ The examples require R2023a (or newer) version the following products:
 ### Method 1
 The first method uses PostSteFcn callback to get the latest simulation results (response) and update
 parameter values (stimuli). to use this method, the model should be setup as shown below, with
-stimuli coming into the model as parameter updates. The parameter is used in the Constant block.
+stimuli coming into the model as parameter updates. When the value of the parameter, p, in the Constant 
+block changes, its value is picked up by 'The Algorithm', block.
 
 ![alt text](./ParamTimesTwoModel.png "ParamTimesTwoModel")
 
