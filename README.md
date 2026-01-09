@@ -12,15 +12,15 @@ The examples require R2023a (or newer) version the following products:
 
 ### Method 1
 The first method uses PostSteFcn callback to get the latest simulation results (response) and update
-parameter values (stimuli). to use this method, the model should be setup as shown above, with
-stimuli coming into the model as parameter updates.
+parameter values (stimuli). to use this method, the model should be setup as shown below, with
+stimuli coming into the model as parameter updates. The parameter is used in the Constant block.
 
 ![alt text](./ParamTimesTwoModel.png "ParamTimesTwoModel")
 
 ### Method 2
 The second method uses ExternalInputsFcn to get the latest simulation results (response) and specify
-new input signal values (stimuli). For this method the model should be setup as shown above, with
-the stimuli coming into the model as an input signal.
+new input signal values (stimuli). For this method the model should be setup as shown below, with
+the stimuli coming into the model as an input signal through the root inport block, In1.
 
 ![alt text](./InputTimesTwoModel.png "InputTimesTwoModel")
 
